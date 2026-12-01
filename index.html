@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="Descubre seis municipios de la Región de Murcia a través de su patrimonio, naturaleza y gastronomía. Explora las fotografías y guarda tus rincones favoritos.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="MurciaGram · Rincones de Murcia">
+  <meta property="og:description" content="Un recorrido visual por el patrimonio, los paisajes y los sabores de la Región de Murcia.">
+  <meta property="og:url" content="https://alvarofierrof1.github.io/murciagram/">
+  <meta property="og:image" content="https://alvarofierrof1.github.io/murciagram/assets/img/mazarron-desktop.webp">
+  <meta property="og:image:alt" content="Gredas de Bolnuevo en Mazarrón">
+  <link rel="canonical" href="https://alvarofierrof1.github.io/murciagram/">
+  <link rel="stylesheet" href="estilos.css">
+  <title>MurciaGram · Rincones de la Región de Murcia</title>
+</head>
+<body>
+  <a class="salto" href="#galeria">Saltar a la galería</a>
+  <header class="cabecera"><a href="./" class="marca"><i aria-hidden="true"></i>MurciaGram</a><span class="region"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></svg> Región de Murcia</span></header>
+  <aside aria-label="Explorar la colección"><nav aria-label="Filtros de la galería"><fieldset><legend>Explorar</legend>
+    <label class="opcion"><input type="radio" name="filtro" id="todos" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2zM9 3v15m6-12v15"/></svg> Todos los lugares</span></label>
+    <label class="opcion"><input type="radio" name="filtro" id="patrimonio"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5H2Zm2 12h16M6 10v7m6-7v7m6-7v7"/></svg> Patrimonio</span></label>
+    <label class="opcion"><input type="radio" name="filtro" id="naturaleza"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20c1-8 9-12 15-15M5 16C2 8 10 4 21 3c-1 9-5 17-13 15"/></svg> Naturaleza</span></label>
+    <label class="opcion"><input type="radio" name="filtro" id="gastronomia"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M19 3c-3 2-5 8-4 11h4m0-11v18"/></svg> Gastronomía</span></label>
+    <label class="opcion"><input type="radio" name="filtro" id="guardados"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg> Me gusta</span></label>
+  </fieldset></nav></aside>
+  <main id="galeria" tabindex="-1">
+    <h1>Rincones de <em>Murcia.</em></h1>
+    <p class="intro">De la huerta al Mediterráneo, seis municipios para descubrir la región.</p>
+    <section class="galeria" aria-label="Galería de municipios">
+      <article class="tarjeta patrimonio" data-municipio="murcia" tabindex="0" aria-labelledby="nombre-murcia">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/murcia-mobile.webp"><img src="assets/img/murcia-desktop.webp" alt="Fachada y campanario de la catedral de Murcia iluminados por el sol bajo" loading="eager" decoding="async"></picture>
+          <figcaption class="leyenda">En la plaza del Cardenal Belluga, la fachada de la catedral invita a levantar la vista.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Murcia">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Murcia"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://web.murcia.es/" aria-label="Web oficial de Murcia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Patrimonio · La catedral</span><h2 id="nombre-murcia">Murcia</h2>
+      </article>
+      <article class="tarjeta naturaleza" data-municipio="mazarron" tabindex="0" aria-labelledby="nombre-mazarron">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/mazarron-mobile.webp"><img src="assets/img/mazarron-desktop.webp" alt="Formaciones de arenisca en las Gredas de Bolnuevo" loading="lazy" decoding="async"></picture>
+          <figcaption class="leyenda">El viento y el agua han tallado las siluetas de Bolnuevo junto al Mediterráneo.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Mazarrón">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Mazarrón"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://www.mazarron.es/es/" aria-label="Web oficial de Mazarrón"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Naturaleza · Gredas de Bolnuevo</span><h2 id="nombre-mazarron">Mazarrón</h2>
+      </article>
+      <article class="tarjeta patrimonio" data-municipio="cartagena" tabindex="0" aria-labelledby="nombre-cartagena">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/cartagena-mobile.webp"><img src="assets/img/cartagena-desktop.webp" alt="Columnas y pórtico del teatro romano de Cartagena bajo el cielo azul" loading="lazy" decoding="async"></picture>
+          <figcaption class="leyenda">Las gradas del teatro dibujan un semicírculo de piedra en pleno casco histórico.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Cartagena">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Cartagena"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://www.cartagena.es/" aria-label="Web oficial de Cartagena"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Patrimonio · Teatro romano</span><h2 id="nombre-cartagena">Cartagena</h2>
+      </article>
+      <article class="tarjeta naturaleza" data-municipio="cieza" tabindex="0" aria-labelledby="nombre-cieza">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/cieza-mobile.webp"><img src="assets/img/cieza-desktop.webp" alt="Árboles frutales en flor en la huerta de Cieza" loading="lazy" decoding="async"></picture>
+          <figcaption class="leyenda">En la vega del Segura, los frutales transforman la huerta en un mosaico de flores.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Cieza">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Cieza"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://www.cieza.es/" aria-label="Web oficial de Cieza"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Naturaleza · La floración</span><h2 id="nombre-cieza">Cieza</h2>
+      </article>
+      <article class="tarjeta gastronomia" data-municipio="calasparra" tabindex="0" aria-labelledby="nombre-calasparra">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/calasparra-mobile.webp"><img src="assets/img/calasparra-desktop.webp" alt="Detalle de los granos blancos del arroz de Calasparra" loading="lazy" decoding="async"></picture>
+          <figcaption class="leyenda">La cultura del arroz une el agua del Segura, las parcelas de cultivo y la mesa de Calasparra.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Calasparra">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Calasparra"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://calasparra.org/" aria-label="Web oficial de Calasparra"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Gastronomía · Tierra de arroz</span><h2 id="nombre-calasparra">Calasparra</h2>
+      </article>
+      <article class="tarjeta patrimonio" data-municipio="lorca" tabindex="0" aria-labelledby="nombre-lorca">
+        <figure>
+          <picture><source media="(width <= 600px)" srcset="assets/img/lorca-mobile.webp"><img src="assets/img/lorca-desktop.webp" alt="Torre Alfonsina del castillo de Lorca" loading="lazy" decoding="async"></picture>
+          <figcaption class="leyenda">La torre Alfonsina se alza sobre Lorca y domina el valle del Guadalentín.</figcaption>
+          <nav class="acciones" aria-label="Acciones de Lorca">
+            <label class="favorito"><input type="checkbox" data-accion="me-gusta" aria-label="Me gusta Lorca"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 6l-1.1-1.2a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8Z"/></svg></span></label>
+            <a class="externo" href="https://www.lorca.es/" aria-label="Web oficial de Lorca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7m0-7L10 14m-1-9H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg></a>
+          </nav>
+        </figure>
+        <span class="tipo">Patrimonio · Torre Alfonsina</span><h2 id="nombre-lorca">Lorca</h2>
+      </article>
+    </section>
+    <p class="vacio">Aún no has marcado ningún lugar. Elige un corazón en «Todos los lugares» para verlo aquí.</p>
+  </main>
+  <footer><span>MurciaGram · Proyecto académico</span><a href="https://github.com/alvarofierrof1/murciagram/blob/main/CREDITOS.md">Créditos de las fotografías</a></footer>
+</body></html>
+
